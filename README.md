@@ -2,6 +2,10 @@
 
 Built this because I kept forgetting exact PowerShell and Git flags, wasting time on syntax I already knew conceptually. Cmdora lets you just say what you mean - it figures out the command, runs it, and shows you the result.
 
+![Cmdora previews the PowerShell command to create src/search.py, asks for approval, then lists the new file alongside the other Python files.](docs/cmdora-demo.gif)
+
+[Watch the PowerShell demo in full resolution (MP4)](docs/cmdora-demo.mp4)
+
 ```powershell
 cmdora "list all python files in src"
 cmdora "show the files modified today"
