@@ -4,14 +4,6 @@ Built this because I kept forgetting exact PowerShell and Git flags, wasting tim
 
 ![Cmdora previews the PowerShell command to create src/search.py, asks for approval, then lists the new file alongside the other Python files.](docs/cmdora-demo.gif)
 
-[Watch the PowerShell demo in full resolution (MP4)](docs/cmdora-demo.mp4)
-
-```powershell
-cmdora "list all python files in src"
-cmdora "show the files modified today"
-cmdora "commit my changes with message refactor auth module"
-```
-
 That's the whole idea. No mode-switching, no config files to learn, no prompt engineering. Just describe the task.
 
 **→ [cmdora-ai.vercel.app](https://cmdora-ai.vercel.app)** - see a walkthrough, and install guide if you want to check it out before installing.
